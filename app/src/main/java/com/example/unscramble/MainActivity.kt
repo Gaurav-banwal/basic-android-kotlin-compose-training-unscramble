@@ -14,6 +14,17 @@
  * limitations under the License.
  */
 
+/*The use of the UDF pattern for app architecture has the following implications:
+
+The ViewModel holds and exposes the state the UI consumes.
+The UI state is application data transformed by the ViewModel.
+The UI notifies the ViewModel of user events.
+The ViewModel handles the user actions and updates the state.
+The updated state is fed back to the UI to render.
+This process repeats for any event that causes a mutation of state
+*/
+
+
 package com.example.unscramble
 
 import android.os.Bundle
